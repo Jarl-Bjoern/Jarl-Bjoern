@@ -108,9 +108,11 @@
   <tr>
     <td>    
         <p align="center"></p>
+        <p align="center">??</p>
     </td>
     <td>
         <p align="center"></p>
+        <p align="center">??</p>
     </td>
     <td>
         <p align="center">HackTricks Azure Red Team Expert</p>
