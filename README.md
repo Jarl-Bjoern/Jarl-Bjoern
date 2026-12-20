@@ -92,6 +92,31 @@
         <p align="center">2024</p>
     </td>
   </tr>
+  <tr>
+    <th>
+        <a></a>
+    </th>
+    <th>
+        <a></a>
+    </th>
+    <th>
+        <a href="https://hacktricks-training.com/certificates/08b7e82f-3269-449c-9f1e-6affb66513d2/">
+            <img src="https://hacktricks-training.com/_next/image/?url=%2Fimages%2Fcans%2FAZRTE_CAN.png&w=750&q=75" width=250>
+        </a>
+    </th>
+  </tr>  
+  <tr>
+    <td>    
+        <p align="center"></p>
+    </td>
+    <td>
+        <p align="center"></p>
+    </td>
+    <td>
+        <p align="center">HackTricks Azure Red Team Expert</p>
+        <p align="center">2026</p>
+    </td>
+  </tr>
 <!--
   <tr>
     <th>
@@ -119,8 +144,8 @@
 </table>
 
 ## Currently working on
-<a href="https://hacktricks-training.com/courses/azrte/">
-    <img src="https://hacktricks-training.com/_next/image/?url=%2Fimages%2Fcans%2FAZRTE_CAN.png&w=750&q=75" width=250>
+<a href="https://hacktricks-training.com/courses/krte/">
+    <img src="https://hacktricks-training.com/_next/image/?url=%2Fimages%2Fcans%2FKRTE_CAN.png&w=750&q=75" width=250>
 </a>
 <br>
 
